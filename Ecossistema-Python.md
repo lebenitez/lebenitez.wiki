@@ -1,4 +1,3 @@
-# Ecossistema Python
 ## Mapa Completo de Bibliotecas por Área de Aplicação
 
 ---
